@@ -16,10 +16,15 @@ BainTTestBayesianOneSample(
   hypothesis = "equalNotEqual",
   plotHeight = 320,
   plotWidth = 480,
-  seed = 632072,
+  seed = 214920,
   testValue = 0,
-  variables = list(types = list(), value = list())
+  variables = list(types = list(), value = list()),
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Bain One Sample T-Test

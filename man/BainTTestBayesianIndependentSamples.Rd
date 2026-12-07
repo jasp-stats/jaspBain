@@ -17,9 +17,14 @@ BainTTestBayesianIndependentSamples(
   hypothesis = "equalNotEqual",
   plotHeight = 320,
   plotWidth = 480,
-  seed = 58406,
-  variables = list(types = list(), value = list())
+  seed = 689720,
+  variables = list(types = list(), value = list()),
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Bain Welch's T-Test

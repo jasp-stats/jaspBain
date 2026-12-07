@@ -20,10 +20,15 @@ BainSemBayesian(
   pathDiagramLegend = FALSE,
   plotHeight = 320,
   plotWidth = 480,
-  seed = 783107,
+  seed = 215418,
   standardized = FALSE,
-  syntax = list(columns = list(), model = "", modelOriginal = "")
+  syntax = list(columns = list(), model = "", modelOriginal = ""),
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Bain Structural Equation Modeling

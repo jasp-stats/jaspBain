@@ -19,9 +19,14 @@ BainAncovaBayesian(
   model = "",
   plotHeight = 320,
   plotWidth = 480,
-  seed = 875530,
-  standardized = FALSE
+  seed = 299114,
+  standardized = FALSE,
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Bain ANCOVA
