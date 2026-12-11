@@ -1,5 +1,8 @@
 context("Bain SEM")
 
+# The two affected fits differ by up to 7e-8 relative across Windows and Linux.
+semTolerance <- list(rtol = 1e-7)
+
 # ==================================================================================================
 
 # library(bain)
@@ -103,12 +106,15 @@ test_that("Bayes Factor Matrix table results match", {
 
 test_that("Coefficients for Parameters table results match", {
 	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_descriptivesTable"]]
-	jaspTools::expect_snapshot_table(table, "coefficients-for-parameters-2")
+	jaspTools::expect_snapshot_table(table, "coefficients-for-parameters-2",
+	                                 columns = list(se = semTolerance))
 })
 
 test_that("Bain Structural Equation Model table results match", {
 	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]]
-	jaspTools::expect_snapshot_table(table, "bain-structural-equation-model-2")
+	jaspTools::expect_snapshot_table(table, "bain-structural-equation-model-2",
+	                                 columns = list(BF = semTolerance, BFu = semTolerance,
+	                                                PMP2 = semTolerance, PMP3 = semTolerance))
 })
 
 test_that("Path Diagram plot matches", {
@@ -154,17 +160,21 @@ results <- jaspTools::runAnalysis("BainSemBayesian", "sesame.csv", options)
 
 test_that("Bayes Factor Matrix table results match", {
 	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_bayesFactorMatrix"]]
-	jaspTools::expect_snapshot_table(table, "bayes-factor-matrix-3")
+	jaspTools::expect_snapshot_table(table, "bayes-factor-matrix-3",
+	                                 columns = list(H1 = semTolerance, H2 = semTolerance, H3 = semTolerance))
 })
 
 test_that("Coefficients for Parameters table results match", {
 	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_descriptivesTable"]]
-	jaspTools::expect_snapshot_table(table, "coefficients-for-parameters-3")
+	jaspTools::expect_snapshot_table(table, "coefficients-for-parameters-3",
+	                                 columns = list(se = semTolerance))
 })
 
 test_that("Bain Structural Equation Model table results match", {
 	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]]
-	jaspTools::expect_snapshot_table(table, "bain-structural-equation-model-3")
+	jaspTools::expect_snapshot_table(table, "bain-structural-equation-model-3",
+	                                 columns = list(BF = semTolerance, BFu = semTolerance,
+	                                                PMP1 = semTolerance, PMP2 = semTolerance, PMP3 = semTolerance))
 })
 
 test_that("Hypothesis Legend table results match", {
