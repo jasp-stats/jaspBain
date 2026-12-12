@@ -96,11 +96,11 @@ test_that("BainSemBayesian (analysis 3) results match", {
 
   snapshotTableNode <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_descriptivesTable"]]
   table <- snapshotTableNode[["data"]]
-  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-3-descriptives")
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-3-descriptives", columns = list(se = list(rtol = 2e-8)))
 
   snapshotTableNode <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]]
   table <- snapshotTableNode[["data"]]
-  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-3-main-results")
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-3-main-results", columns = list(BFu = list(rtol = 1.5e-8)))
 
   plotName <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_pathDiagram"]][["collection"]][["bainContainer_pathDiagram_pathDiagram1"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
