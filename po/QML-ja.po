@@ -526,3 +526,73 @@ msgstr "Fraction(比)"
 msgctxt "Seed|"
 msgid "Seed"
 msgstr "シード"
+
+msgctxt "DataLibrary|"
+msgid "One Sample T-Test"
+msgstr ""
+
+msgctxt "DataLibrary|"
+msgid ""
+"This JASP file demonstrates a Bain one sample t-test using the Sesame Street "
+"data. <br><br> <i>Data set included in the bain R package.</i>"
+msgstr ""
+
+msgctxt "DataLibrary|"
+msgid "Welch's T-Test"
+msgstr ""
+
+msgctxt "DataLibrary|"
+msgid ""
+"This JASP file demonstrates a Bain Welch's t-test using the Sesame Street "
+"data. <br><br> <i>Data set included in the bain R package.</i>"
+msgstr ""
+
+msgctxt "DataLibrary|"
+msgid "Paired Samples T-Test"
+msgstr ""
+
+msgctxt "DataLibrary|"
+msgid ""
+"This JASP file demonstrates a Bain paired samples t-test using the Sesame "
+"Street data. <br><br> <i>Data set included in the bain R package.</i>"
+msgstr ""
+
+msgctxt "DataLibrary|"
+msgid "ANOVA"
+msgstr ""
+
+msgctxt "DataLibrary|"
+msgid ""
+"This JASP file demonstrates a Bain ANOVA using the Sesame Street data. "
+"<br><br> <i>Data set included in the bain R package.</i>"
+msgstr ""
+
+msgctxt "DataLibrary|"
+msgid "ANCOVA"
+msgstr ""
+
+msgctxt "DataLibrary|"
+msgid ""
+"This JASP file demonstrates a Bain ANCOVA using the Sesame Street data. "
+"<br><br> <i>Data set included in the bain R package.</i>"
+msgstr ""
+
+msgctxt "DataLibrary|"
+msgid "Regression"
+msgstr ""
+
+msgctxt "DataLibrary|"
+msgid ""
+"This JASP file demonstrates a Bain regression using the Sesame Street data. "
+"<br><br> <i>Data set included in the bain R package.</i>"
+msgstr ""
+
+msgctxt "DataLibrary|"
+msgid "Structural Equation Modeling"
+msgstr ""
+
+msgctxt "DataLibrary|"
+msgid ""
+"This JASP file demonstrates a Bain Structural Equation Model using the "
+"Sesame Street data. <br><br> <i>Data set included in the bain R package.</i>"
+msgstr ""
