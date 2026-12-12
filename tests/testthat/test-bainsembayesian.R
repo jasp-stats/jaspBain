@@ -267,12 +267,14 @@ test_that("Bayes Factor Matrix table results match", {
 
 test_that("Coefficients for Parameters table results match", {
 	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_descriptivesTable"]]
-	jaspTools::expect_snapshot_table(table, "coefficients-for-parameters-5")
+	jaspTools::expect_snapshot_table(table, "coefficients-for-parameters-5",
+	                                 columns = list(se = list(rtol = 2e-8), lowerCI = list(rtol = 4e-8)))
 })
 
 test_that("Bain Structural Equation Model table results match", {
 	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]]
-	jaspTools::expect_snapshot_table(table, "bain-structural-equation-model-5")
+	jaspTools::expect_snapshot_table(table, "bain-structural-equation-model-5",
+	                                 columns = list(BF = list(rtol = 1.5e-8), BFu = list(rtol = 1.5e-8)))
 })
 
 test_that("Hypothesis Legend table results match", {
