@@ -19,7 +19,7 @@ BainAncovaBayesian(
   model = "",
   plotHeight = 320,
   plotWidth = 480,
-  seed = 299114,
+  seed = 606487,
   standardized = FALSE,
   ...
 )

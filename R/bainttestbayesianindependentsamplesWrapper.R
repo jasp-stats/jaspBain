@@ -21,6 +21,7 @@
 #'
 #' @param ... options that are not an argument of this function: the options of an older version of the
 #'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 BainTTestBayesianIndependentSamples <- function(
           data = NULL,
           version = "1",
@@ -34,7 +35,7 @@ BainTTestBayesianIndependentSamples <- function(
           hypothesis = "equalNotEqual",
           plotHeight = 320,
           plotWidth = 480,
-          seed = 689720,
+          seed = 460918,
           variables = list(types = list(), value = list()),
           ...) {
 

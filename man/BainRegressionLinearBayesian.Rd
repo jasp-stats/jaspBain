@@ -17,7 +17,7 @@ BainRegressionLinearBayesian(
   model = "",
   plotHeight = 320,
   plotWidth = 480,
-  seed = 322255,
+  seed = 892227,
   standardized = FALSE,
   ...
 )

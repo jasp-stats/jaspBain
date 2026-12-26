@@ -16,7 +16,7 @@ BainTTestBayesianOneSample(
   hypothesis = "equalNotEqual",
   plotHeight = 320,
   plotWidth = 480,
-  seed = 214920,
+  seed = 565699,
   testValue = 0,
   variables = list(types = list(), value = list()),
   ...

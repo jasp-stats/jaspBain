@@ -21,6 +21,7 @@
 #'
 #' @param ... options that are not an argument of this function: the options of an older version of the
 #'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 BainAnovaBayesian <- function(
           data = NULL,
           version = "1",
@@ -35,7 +36,7 @@ BainAnovaBayesian <- function(
           model = "",
           plotHeight = 320,
           plotWidth = 480,
-          seed = 76867,
+          seed = 290123,
           standardized = FALSE,
           ...) {
 

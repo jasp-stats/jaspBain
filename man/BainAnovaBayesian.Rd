@@ -18,7 +18,7 @@ BainAnovaBayesian(
   model = "",
   plotHeight = 320,
   plotWidth = 480,
-  seed = 76867,
+  seed = 290123,
   standardized = FALSE,
   ...
 )

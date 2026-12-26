@@ -17,7 +17,7 @@ BainTTestBayesianPairedSamples(
   pairs = list(),
   plotHeight = 320,
   plotWidth = 480,
-  seed = 636903,
+  seed = 274346,
   ...
 )
 }

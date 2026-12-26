@@ -17,7 +17,7 @@ BainTTestBayesianIndependentSamples(
   hypothesis = "equalNotEqual",
   plotHeight = 320,
   plotWidth = 480,
-  seed = 689720,
+  seed = 460918,
   variables = list(types = list(), value = list()),
   ...
 )
